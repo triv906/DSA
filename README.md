@@ -65,6 +65,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | ------- |
 | [0100-same-tree](https://github.com/triv906/DSA/tree/master/0100-same-tree) |
 | [0337-house-robber-iii](https://github.com/triv906/DSA/tree/master/0337-house-robber-iii) |
+| [0547-number-of-provinces](https://github.com/triv906/DSA/tree/master/0547-number-of-provinces) |
 ## Binary Tree
 |  |
 | ------- |
@@ -92,6 +93,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/triv906/DSA/tree/master/0100-same-tree) |
+| [0547-number-of-provinces](https://github.com/triv906/DSA/tree/master/0547-number-of-provinces) |
 ## String
 |  |
 | ------- |
@@ -115,4 +117,12 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/triv906/DSA/tree/master/0424-longest-repeating-character-replacement) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/triv906/DSA/tree/master/0547-number-of-provinces) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/triv906/DSA/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
