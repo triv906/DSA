@@ -83,6 +83,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/triv906/DSA/tree/master/0001-two-sum) |
+| [0424-longest-repeating-character-replacement](https://github.com/triv906/DSA/tree/master/0424-longest-repeating-character-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -94,6 +95,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 ## String
 |  |
 | ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/triv906/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/triv906/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 ## Math
 |  |
@@ -109,4 +111,8 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [1463-cherry-pickup-ii](https://github.com/triv906/DSA/tree/master/1463-cherry-pickup-ii) |
+## Sliding Window
+|  |
+| ------- |
+| [0424-longest-repeating-character-replacement](https://github.com/triv906/DSA/tree/master/0424-longest-repeating-character-replacement) |
 <!---LeetCode Topics End-->
