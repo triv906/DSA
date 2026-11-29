@@ -41,6 +41,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0120-triangle](https://github.com/triv906/DSA/tree/master/0120-triangle) |
 | [0152-maximum-product-subarray](https://github.com/triv906/DSA/tree/master/0152-maximum-product-subarray) |
 | [0198-house-robber](https://github.com/triv906/DSA/tree/master/0198-house-robber) |
+| [0200-number-of-islands](https://github.com/triv906/DSA/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/triv906/DSA/tree/master/0213-house-robber-ii) |
 | [1463-cherry-pickup-ii](https://github.com/triv906/DSA/tree/master/1463-cherry-pickup-ii) |
 | [1470-shuffle-the-array](https://github.com/triv906/DSA/tree/master/1470-shuffle-the-array) |
@@ -64,6 +65,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/triv906/DSA/tree/master/0100-same-tree) |
+| [0200-number-of-islands](https://github.com/triv906/DSA/tree/master/0200-number-of-islands) |
 | [0337-house-robber-iii](https://github.com/triv906/DSA/tree/master/0337-house-robber-iii) |
 | [0547-number-of-provinces](https://github.com/triv906/DSA/tree/master/0547-number-of-provinces) |
 ## Binary Tree
@@ -93,6 +95,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/triv906/DSA/tree/master/0100-same-tree) |
+| [0200-number-of-islands](https://github.com/triv906/DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/triv906/DSA/tree/master/0547-number-of-provinces) |
 ## String
 |  |
@@ -112,6 +115,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/triv906/DSA/tree/master/0200-number-of-islands) |
 | [1463-cherry-pickup-ii](https://github.com/triv906/DSA/tree/master/1463-cherry-pickup-ii) |
 ## Sliding Window
 |  |
@@ -120,6 +124,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 ## Union-Find
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/triv906/DSA/tree/master/0200-number-of-islands) |
 | [0547-number-of-provinces](https://github.com/triv906/DSA/tree/master/0547-number-of-provinces) |
 ## Graph Theory
 |  |
