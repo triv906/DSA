@@ -40,6 +40,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0026-remove-duplicates-from-sorted-array](https://github.com/triv906/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0120-triangle](https://github.com/triv906/DSA/tree/master/0120-triangle) |
 | [0152-maximum-product-subarray](https://github.com/triv906/DSA/tree/master/0152-maximum-product-subarray) |
+| [0189-rotate-array](https://github.com/triv906/DSA/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/triv906/DSA/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/triv906/DSA/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/triv906/DSA/tree/master/0213-house-robber-ii) |
@@ -91,6 +92,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/triv906/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0189-rotate-array](https://github.com/triv906/DSA/tree/master/0189-rotate-array) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -107,6 +109,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | ------- |
 | [0009-palindrome-number](https://github.com/triv906/DSA/tree/master/0009-palindrome-number) |
 | [0062-unique-paths](https://github.com/triv906/DSA/tree/master/0062-unique-paths) |
+| [0189-rotate-array](https://github.com/triv906/DSA/tree/master/0189-rotate-array) |
 | [3360-stone-removal-game](https://github.com/triv906/DSA/tree/master/3360-stone-removal-game) |
 ## Combinatorics
 |  |
