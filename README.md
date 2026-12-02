@@ -39,6 +39,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0001-two-sum](https://github.com/triv906/DSA/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/triv906/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0120-triangle](https://github.com/triv906/DSA/tree/master/0120-triangle) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/triv906/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/triv906/DSA/tree/master/0152-maximum-product-subarray) |
 | [0189-rotate-array](https://github.com/triv906/DSA/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/triv906/DSA/tree/master/0198-house-robber) |
@@ -118,6 +119,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | ------- |
 | [0009-palindrome-number](https://github.com/triv906/DSA/tree/master/0009-palindrome-number) |
 | [0062-unique-paths](https://github.com/triv906/DSA/tree/master/0062-unique-paths) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/triv906/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/triv906/DSA/tree/master/0189-rotate-array) |
 | [3360-stone-removal-game](https://github.com/triv906/DSA/tree/master/3360-stone-removal-game) |
 ## Combinatorics
@@ -158,5 +160,6 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 ## Stack
 |  |
 | ------- |
+| [0150-evaluate-reverse-polish-notation](https://github.com/triv906/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [1441-build-an-array-with-stack-operations](https://github.com/triv906/DSA/tree/master/1441-build-an-array-with-stack-operations) |
 <!---LeetCode Topics End-->
