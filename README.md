@@ -45,6 +45,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0200-number-of-islands](https://github.com/triv906/DSA/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/triv906/DSA/tree/master/0213-house-robber-ii) |
 | [0485-max-consecutive-ones](https://github.com/triv906/DSA/tree/master/0485-max-consecutive-ones) |
+| [0645-set-mismatch](https://github.com/triv906/DSA/tree/master/0645-set-mismatch) |
 | [1463-cherry-pickup-ii](https://github.com/triv906/DSA/tree/master/1463-cherry-pickup-ii) |
 | [1470-shuffle-the-array](https://github.com/triv906/DSA/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/triv906/DSA/tree/master/1929-concatenation-of-array) |
@@ -89,6 +90,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | ------- |
 | [0001-two-sum](https://github.com/triv906/DSA/tree/master/0001-two-sum) |
 | [0424-longest-repeating-character-replacement](https://github.com/triv906/DSA/tree/master/0424-longest-repeating-character-replacement) |
+| [0645-set-mismatch](https://github.com/triv906/DSA/tree/master/0645-set-mismatch) |
 ## Two Pointers
 |  |
 | ------- |
@@ -134,4 +136,12 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/triv906/DSA/tree/master/0547-number-of-provinces) |
+## Bit Manipulation
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/triv906/DSA/tree/master/0645-set-mismatch) |
+## Sorting
+|  |
+| ------- |
+| [0645-set-mismatch](https://github.com/triv906/DSA/tree/master/0645-set-mismatch) |
 <!---LeetCode Topics End-->
