@@ -48,6 +48,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0485-max-consecutive-ones](https://github.com/triv906/DSA/tree/master/0485-max-consecutive-ones) |
 | [0645-set-mismatch](https://github.com/triv906/DSA/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/triv906/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1441-build-an-array-with-stack-operations](https://github.com/triv906/DSA/tree/master/1441-build-an-array-with-stack-operations) |
 | [1463-cherry-pickup-ii](https://github.com/triv906/DSA/tree/master/1463-cherry-pickup-ii) |
 | [1470-shuffle-the-array](https://github.com/triv906/DSA/tree/master/1470-shuffle-the-array) |
 | [1929-concatenation-of-array](https://github.com/triv906/DSA/tree/master/1929-concatenation-of-array) |
@@ -85,6 +86,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 ## Simulation
 |  |
 | ------- |
+| [1441-build-an-array-with-stack-operations](https://github.com/triv906/DSA/tree/master/1441-build-an-array-with-stack-operations) |
 | [1929-concatenation-of-array](https://github.com/triv906/DSA/tree/master/1929-concatenation-of-array) |
 | [3360-stone-removal-game](https://github.com/triv906/DSA/tree/master/3360-stone-removal-game) |
 ## Hash Table
@@ -153,4 +155,8 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/triv906/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+## Stack
+|  |
+| ------- |
+| [1441-build-an-array-with-stack-operations](https://github.com/triv906/DSA/tree/master/1441-build-an-array-with-stack-operations) |
 <!---LeetCode Topics End-->
