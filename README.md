@@ -51,6 +51,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0636-exclusive-time-of-functions](https://github.com/triv906/DSA/tree/master/0636-exclusive-time-of-functions) |
 | [0645-set-mismatch](https://github.com/triv906/DSA/tree/master/0645-set-mismatch) |
 | [0739-daily-temperatures](https://github.com/triv906/DSA/tree/master/0739-daily-temperatures) |
+| [1046-last-stone-weight](https://github.com/triv906/DSA/tree/master/1046-last-stone-weight) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/triv906/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1441-build-an-array-with-stack-operations](https://github.com/triv906/DSA/tree/master/1441-build-an-array-with-stack-operations) |
 | [1463-cherry-pickup-ii](https://github.com/triv906/DSA/tree/master/1463-cherry-pickup-ii) |
@@ -192,4 +193,8 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | ------- |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/triv906/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2073-time-needed-to-buy-tickets](https://github.com/triv906/DSA/tree/master/2073-time-needed-to-buy-tickets) |
+## Heap (Priority Queue)
+|  |
+| ------- |
+| [1046-last-stone-weight](https://github.com/triv906/DSA/tree/master/1046-last-stone-weight) |
 <!---LeetCode Topics End-->
