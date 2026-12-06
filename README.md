@@ -46,6 +46,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0198-house-robber](https://github.com/triv906/DSA/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/triv906/DSA/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/triv906/DSA/tree/master/0213-house-robber-ii) |
+| [0373-find-k-pairs-with-smallest-sums](https://github.com/triv906/DSA/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/triv906/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/triv906/DSA/tree/master/0485-max-consecutive-ones) |
 | [0636-exclusive-time-of-functions](https://github.com/triv906/DSA/tree/master/0636-exclusive-time-of-functions) |
@@ -196,5 +197,6 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 ## Heap (Priority Queue)
 |  |
 | ------- |
+| [0373-find-k-pairs-with-smallest-sums](https://github.com/triv906/DSA/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [1046-last-stone-weight](https://github.com/triv906/DSA/tree/master/1046-last-stone-weight) |
 <!---LeetCode Topics End-->
