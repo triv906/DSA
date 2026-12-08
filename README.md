@@ -39,6 +39,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0001-two-sum](https://github.com/triv906/DSA/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/triv906/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0084-largest-rectangle-in-histogram](https://github.com/triv906/DSA/tree/master/0084-largest-rectangle-in-histogram) |
+| [0088-merge-sorted-array](https://github.com/triv906/DSA/tree/master/0088-merge-sorted-array) |
 | [0120-triangle](https://github.com/triv906/DSA/tree/master/0120-triangle) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/triv906/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0152-maximum-product-subarray](https://github.com/triv906/DSA/tree/master/0152-maximum-product-subarray) |
@@ -112,6 +113,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/triv906/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0088-merge-sorted-array](https://github.com/triv906/DSA/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/triv906/DSA/tree/master/0189-rotate-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/triv906/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Breadth-First Search
@@ -164,6 +166,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/triv906/DSA/tree/master/0088-merge-sorted-array) |
 | [0645-set-mismatch](https://github.com/triv906/DSA/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/triv906/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Counting Sort
