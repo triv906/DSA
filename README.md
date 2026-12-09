@@ -38,6 +38,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | ------- |
 | [0001-two-sum](https://github.com/triv906/DSA/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/triv906/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/triv906/DSA/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/triv906/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/triv906/DSA/tree/master/0088-merge-sorted-array) |
 | [0120-triangle](https://github.com/triv906/DSA/tree/master/0120-triangle) |
@@ -118,6 +119,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/triv906/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0075-sort-colors](https://github.com/triv906/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/triv906/DSA/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/triv906/DSA/tree/master/0189-rotate-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/triv906/DSA/tree/master/3884-first-matching-character-from-both-ends) |
@@ -172,6 +174,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 ## Sorting
 |  |
 | ------- |
+| [0075-sort-colors](https://github.com/triv906/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/triv906/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/triv906/DSA/tree/master/0169-majority-element) |
 | [0645-set-mismatch](https://github.com/triv906/DSA/tree/master/0645-set-mismatch) |
@@ -227,4 +230,12 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0169-majority-element](https://github.com/triv906/DSA/tree/master/0169-majority-element) |
+## Quicksort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/triv906/DSA/tree/master/0075-sort-colors) |
+## Bubble Sort
+|  |
+| ------- |
+| [0075-sort-colors](https://github.com/triv906/DSA/tree/master/0075-sort-colors) |
 <!---LeetCode Topics End-->
