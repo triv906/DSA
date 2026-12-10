@@ -38,6 +38,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | ------- |
 | [0001-two-sum](https://github.com/triv906/DSA/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/triv906/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0056-merge-intervals](https://github.com/triv906/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/triv906/DSA/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/triv906/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/triv906/DSA/tree/master/0088-merge-sorted-array) |
@@ -174,6 +175,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 ## Sorting
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/triv906/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/triv906/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/triv906/DSA/tree/master/0088-merge-sorted-array) |
 | [0169-majority-element](https://github.com/triv906/DSA/tree/master/0169-majority-element) |
@@ -233,6 +235,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 ## Quicksort
 |  |
 | ------- |
+| [0056-merge-intervals](https://github.com/triv906/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/triv906/DSA/tree/master/0075-sort-colors) |
 ## Bubble Sort
 |  |
