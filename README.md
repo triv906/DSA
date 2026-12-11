@@ -52,6 +52,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0198-house-robber](https://github.com/triv906/DSA/tree/master/0198-house-robber) |
 | [0200-number-of-islands](https://github.com/triv906/DSA/tree/master/0200-number-of-islands) |
 | [0213-house-robber-ii](https://github.com/triv906/DSA/tree/master/0213-house-robber-ii) |
+| [0287-find-the-duplicate-number](https://github.com/triv906/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0373-find-k-pairs-with-smallest-sums](https://github.com/triv906/DSA/tree/master/0373-find-k-pairs-with-smallest-sums) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/triv906/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/triv906/DSA/tree/master/0485-max-consecutive-ones) |
@@ -123,6 +124,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0075-sort-colors](https://github.com/triv906/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/triv906/DSA/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/triv906/DSA/tree/master/0189-rotate-array) |
+| [0287-find-the-duplicate-number](https://github.com/triv906/DSA/tree/master/0287-find-the-duplicate-number) |
 | [3884-first-matching-character-from-both-ends](https://github.com/triv906/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Breadth-First Search
 |  |
@@ -171,6 +173,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0136-single-number](https://github.com/triv906/DSA/tree/master/0136-single-number) |
+| [0287-find-the-duplicate-number](https://github.com/triv906/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/triv906/DSA/tree/master/0645-set-mismatch) |
 ## Sorting
 |  |
@@ -241,4 +244,16 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0075-sort-colors](https://github.com/triv906/DSA/tree/master/0075-sort-colors) |
+## Binary Search
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/triv906/DSA/tree/master/0287-find-the-duplicate-number) |
+## Pigeonhole Principle
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/triv906/DSA/tree/master/0287-find-the-duplicate-number) |
+## Floyd's Cycle Finding Algorithm
+|  |
+| ------- |
+| [0287-find-the-duplicate-number](https://github.com/triv906/DSA/tree/master/0287-find-the-duplicate-number) |
 <!---LeetCode Topics End-->
