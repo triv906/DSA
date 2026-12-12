@@ -38,6 +38,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | ------- |
 | [0001-two-sum](https://github.com/triv906/DSA/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/triv906/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/triv906/DSA/tree/master/0042-trapping-rain-water) |
 | [0056-merge-intervals](https://github.com/triv906/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/triv906/DSA/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/triv906/DSA/tree/master/0084-largest-rectangle-in-histogram) |
@@ -71,6 +72,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 ## Dynamic Programming
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/triv906/DSA/tree/master/0042-trapping-rain-water) |
 | [0062-unique-paths](https://github.com/triv906/DSA/tree/master/0062-unique-paths) |
 | [0120-triangle](https://github.com/triv906/DSA/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/triv906/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -121,6 +123,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/triv906/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
+| [0042-trapping-rain-water](https://github.com/triv906/DSA/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/triv906/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/triv906/DSA/tree/master/0088-merge-sorted-array) |
 | [0189-rotate-array](https://github.com/triv906/DSA/tree/master/0189-rotate-array) |
@@ -192,6 +195,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 ## Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/triv906/DSA/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/triv906/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/triv906/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0636-exclusive-time-of-functions](https://github.com/triv906/DSA/tree/master/0636-exclusive-time-of-functions) |
@@ -202,6 +206,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 ## Monotonic Stack
 |  |
 | ------- |
+| [0042-trapping-rain-water](https://github.com/triv906/DSA/tree/master/0042-trapping-rain-water) |
 | [0084-largest-rectangle-in-histogram](https://github.com/triv906/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0739-daily-temperatures](https://github.com/triv906/DSA/tree/master/0739-daily-temperatures) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/triv906/DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
