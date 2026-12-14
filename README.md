@@ -130,6 +130,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0042-trapping-rain-water](https://github.com/triv906/DSA/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/triv906/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/triv906/DSA/tree/master/0088-merge-sorted-array) |
+| [0151-reverse-words-in-a-string](https://github.com/triv906/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0189-rotate-array](https://github.com/triv906/DSA/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/triv906/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0443-string-compression](https://github.com/triv906/DSA/tree/master/0443-string-compression) |
@@ -143,6 +144,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 ## String
 |  |
 | ------- |
+| [0151-reverse-words-in-a-string](https://github.com/triv906/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/triv906/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/triv906/DSA/tree/master/0443-string-compression) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/triv906/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
