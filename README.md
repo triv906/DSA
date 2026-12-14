@@ -43,6 +43,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0075-sort-colors](https://github.com/triv906/DSA/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/triv906/DSA/tree/master/0084-largest-rectangle-in-histogram) |
 | [0088-merge-sorted-array](https://github.com/triv906/DSA/tree/master/0088-merge-sorted-array) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/triv906/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0120-triangle](https://github.com/triv906/DSA/tree/master/0120-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/triv906/DSA/tree/master/0121-best-time-to-buy-and-sell-stock) |
 | [0136-single-number](https://github.com/triv906/DSA/tree/master/0136-single-number) |
@@ -85,6 +86,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/triv906/DSA/tree/master/0100-same-tree) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/triv906/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0337-house-robber-iii](https://github.com/triv906/DSA/tree/master/0337-house-robber-iii) |
 ## Depth-First Search
 |  |
@@ -97,6 +99,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0100-same-tree](https://github.com/triv906/DSA/tree/master/0100-same-tree) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/triv906/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0337-house-robber-iii](https://github.com/triv906/DSA/tree/master/0337-house-robber-iii) |
 ## DP on Trees
 |  |
@@ -114,6 +117,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/triv906/DSA/tree/master/0001-two-sum) |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/triv906/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0169-majority-element](https://github.com/triv906/DSA/tree/master/0169-majority-element) |
 | [0424-longest-repeating-character-replacement](https://github.com/triv906/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/triv906/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -235,6 +239,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 ## Divide and Conquer
 |  |
 | ------- |
+| [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/triv906/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0169-majority-element](https://github.com/triv906/DSA/tree/master/0169-majority-element) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
