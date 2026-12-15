@@ -73,6 +73,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/triv906/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/triv906/DSA/tree/master/0042-trapping-rain-water) |
 | [0062-unique-paths](https://github.com/triv906/DSA/tree/master/0062-unique-paths) |
 | [0120-triangle](https://github.com/triv906/DSA/tree/master/0120-triangle) |
@@ -127,6 +128,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/triv906/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/triv906/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/triv906/DSA/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/triv906/DSA/tree/master/0075-sort-colors) |
@@ -145,6 +147,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/triv906/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0151-reverse-words-in-a-string](https://github.com/triv906/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/triv906/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/triv906/DSA/tree/master/0443-string-compression) |
@@ -273,4 +276,8 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0287-find-the-duplicate-number](https://github.com/triv906/DSA/tree/master/0287-find-the-duplicate-number) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/triv906/DSA/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
