@@ -123,6 +123,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0169-majority-element](https://github.com/triv906/DSA/tree/master/0169-majority-element) |
 | [0424-longest-repeating-character-replacement](https://github.com/triv906/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/triv906/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
+| [0567-permutation-in-string](https://github.com/triv906/DSA/tree/master/0567-permutation-in-string) |
 | [0645-set-mismatch](https://github.com/triv906/DSA/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/triv906/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 ## Two Pointers
@@ -137,6 +138,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0189-rotate-array](https://github.com/triv906/DSA/tree/master/0189-rotate-array) |
 | [0287-find-the-duplicate-number](https://github.com/triv906/DSA/tree/master/0287-find-the-duplicate-number) |
 | [0443-string-compression](https://github.com/triv906/DSA/tree/master/0443-string-compression) |
+| [0567-permutation-in-string](https://github.com/triv906/DSA/tree/master/0567-permutation-in-string) |
 | [3884-first-matching-character-from-both-ends](https://github.com/triv906/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 ## Breadth-First Search
 |  |
@@ -151,6 +153,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0151-reverse-words-in-a-string](https://github.com/triv906/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/triv906/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/triv906/DSA/tree/master/0443-string-compression) |
+| [0567-permutation-in-string](https://github.com/triv906/DSA/tree/master/0567-permutation-in-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/triv906/DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/triv906/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3884-first-matching-character-from-both-ends](https://github.com/triv906/DSA/tree/master/3884-first-matching-character-from-both-ends) |
@@ -176,6 +179,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0424-longest-repeating-character-replacement](https://github.com/triv906/DSA/tree/master/0424-longest-repeating-character-replacement) |
+| [0567-permutation-in-string](https://github.com/triv906/DSA/tree/master/0567-permutation-in-string) |
 ## Union-Find
 |  |
 | ------- |
