@@ -39,6 +39,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0001-two-sum](https://github.com/triv906/DSA/tree/master/0001-two-sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/triv906/DSA/tree/master/0026-remove-duplicates-from-sorted-array) |
 | [0042-trapping-rain-water](https://github.com/triv906/DSA/tree/master/0042-trapping-rain-water) |
+| [0049-group-anagrams](https://github.com/triv906/DSA/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/triv906/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/triv906/DSA/tree/master/0075-sort-colors) |
 | [0084-largest-rectangle-in-histogram](https://github.com/triv906/DSA/tree/master/0084-largest-rectangle-in-histogram) |
@@ -119,6 +120,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/triv906/DSA/tree/master/0001-two-sum) |
+| [0049-group-anagrams](https://github.com/triv906/DSA/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/triv906/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0169-majority-element](https://github.com/triv906/DSA/tree/master/0169-majority-element) |
 | [0424-longest-repeating-character-replacement](https://github.com/triv906/DSA/tree/master/0424-longest-repeating-character-replacement) |
@@ -150,6 +152,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0005-longest-palindromic-substring](https://github.com/triv906/DSA/tree/master/0005-longest-palindromic-substring) |
+| [0049-group-anagrams](https://github.com/triv906/DSA/tree/master/0049-group-anagrams) |
 | [0151-reverse-words-in-a-string](https://github.com/triv906/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/triv906/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/triv906/DSA/tree/master/0443-string-compression) |
@@ -198,6 +201,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 ## Sorting
 |  |
 | ------- |
+| [0049-group-anagrams](https://github.com/triv906/DSA/tree/master/0049-group-anagrams) |
 | [0056-merge-intervals](https://github.com/triv906/DSA/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/triv906/DSA/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/triv906/DSA/tree/master/0088-merge-sorted-array) |
