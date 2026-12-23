@@ -160,6 +160,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0151-reverse-words-in-a-string](https://github.com/triv906/DSA/tree/master/0151-reverse-words-in-a-string) |
 | [0424-longest-repeating-character-replacement](https://github.com/triv906/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/triv906/DSA/tree/master/0443-string-compression) |
+| [0459-repeated-substring-pattern](https://github.com/triv906/DSA/tree/master/0459-repeated-substring-pattern) |
 | [0482-license-key-formatting](https://github.com/triv906/DSA/tree/master/0482-license-key-formatting) |
 | [0520-detect-capital](https://github.com/triv906/DSA/tree/master/0520-detect-capital) |
 | [0567-permutation-in-string](https://github.com/triv906/DSA/tree/master/0567-permutation-in-string) |
@@ -304,4 +305,16 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/triv906/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+## String Matching
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/triv906/DSA/tree/master/0459-repeated-substring-pattern) |
+## Z Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/triv906/DSA/tree/master/0459-repeated-substring-pattern) |
+## Knuth–Morris–Pratt Algorithm
+|  |
+| ------- |
+| [0459-repeated-substring-pattern](https://github.com/triv906/DSA/tree/master/0459-repeated-substring-pattern) |
 <!---LeetCode Topics End-->
