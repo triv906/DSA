@@ -177,6 +177,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0062-unique-paths](https://github.com/triv906/DSA/tree/master/0062-unique-paths) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/triv906/DSA/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/triv906/DSA/tree/master/0189-rotate-array) |
+| [0319-bulb-switcher](https://github.com/triv906/DSA/tree/master/0319-bulb-switcher) |
 | [3360-stone-removal-game](https://github.com/triv906/DSA/tree/master/3360-stone-removal-game) |
 ## Combinatorics
 |  |
@@ -317,4 +318,8 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0459-repeated-substring-pattern](https://github.com/triv906/DSA/tree/master/0459-repeated-substring-pattern) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/triv906/DSA/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
