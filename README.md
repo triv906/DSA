@@ -68,6 +68,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [1463-cherry-pickup-ii](https://github.com/triv906/DSA/tree/master/1463-cherry-pickup-ii) |
 | [1470-shuffle-the-array](https://github.com/triv906/DSA/tree/master/1470-shuffle-the-array) |
 | [1475-final-prices-with-a-special-discount-in-a-shop](https://github.com/triv906/DSA/tree/master/1475-final-prices-with-a-special-discount-in-a-shop) |
+| [1528-shuffle-string](https://github.com/triv906/DSA/tree/master/1528-shuffle-string) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/triv906/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1929-concatenation-of-array](https://github.com/triv906/DSA/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/triv906/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
@@ -164,6 +165,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0482-license-key-formatting](https://github.com/triv906/DSA/tree/master/0482-license-key-formatting) |
 | [0520-detect-capital](https://github.com/triv906/DSA/tree/master/0520-detect-capital) |
 | [0567-permutation-in-string](https://github.com/triv906/DSA/tree/master/0567-permutation-in-string) |
+| [1528-shuffle-string](https://github.com/triv906/DSA/tree/master/1528-shuffle-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/triv906/DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/triv906/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/triv906/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
