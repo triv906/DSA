@@ -121,6 +121,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [2073-time-needed-to-buy-tickets](https://github.com/triv906/DSA/tree/master/2073-time-needed-to-buy-tickets) |
 | [3360-stone-removal-game](https://github.com/triv906/DSA/tree/master/3360-stone-removal-game) |
 | [3842-toggle-light-bulbs](https://github.com/triv906/DSA/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/triv906/DSA/tree/master/3894-traffic-signal-color) |
 ## Hash Table
 |  |
 | ------- |
@@ -174,6 +175,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/triv906/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/triv906/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/triv906/DSA/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/triv906/DSA/tree/master/3894-traffic-signal-color) |
 ## Math
 |  |
 | ------- |
@@ -184,6 +186,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0189-rotate-array](https://github.com/triv906/DSA/tree/master/0189-rotate-array) |
 | [0319-bulb-switcher](https://github.com/triv906/DSA/tree/master/0319-bulb-switcher) |
 | [3360-stone-removal-game](https://github.com/triv906/DSA/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/triv906/DSA/tree/master/3894-traffic-signal-color) |
 ## Combinatorics
 |  |
 | ------- |
