@@ -63,6 +63,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0645-set-mismatch](https://github.com/triv906/DSA/tree/master/0645-set-mismatch) |
 | [0739-daily-temperatures](https://github.com/triv906/DSA/tree/master/0739-daily-temperatures) |
 | [1046-last-stone-weight](https://github.com/triv906/DSA/tree/master/1046-last-stone-weight) |
+| [1207-unique-number-of-occurrences](https://github.com/triv906/DSA/tree/master/1207-unique-number-of-occurrences) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/triv906/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1441-build-an-array-with-stack-operations](https://github.com/triv906/DSA/tree/master/1441-build-an-array-with-stack-operations) |
 | [1463-cherry-pickup-ii](https://github.com/triv906/DSA/tree/master/1463-cherry-pickup-ii) |
@@ -133,6 +134,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/triv906/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0567-permutation-in-string](https://github.com/triv906/DSA/tree/master/0567-permutation-in-string) |
 | [0645-set-mismatch](https://github.com/triv906/DSA/tree/master/0645-set-mismatch) |
+| [1207-unique-number-of-occurrences](https://github.com/triv906/DSA/tree/master/1207-unique-number-of-occurrences) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/triv906/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/triv906/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/triv906/DSA/tree/master/3842-toggle-light-bulbs) |
