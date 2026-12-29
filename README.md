@@ -130,6 +130,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0049-group-anagrams](https://github.com/triv906/DSA/tree/master/0049-group-anagrams) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/triv906/DSA/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0169-majority-element](https://github.com/triv906/DSA/tree/master/0169-majority-element) |
+| [0290-word-pattern](https://github.com/triv906/DSA/tree/master/0290-word-pattern) |
 | [0424-longest-repeating-character-replacement](https://github.com/triv906/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/triv906/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0567-permutation-in-string](https://github.com/triv906/DSA/tree/master/0567-permutation-in-string) |
@@ -165,6 +166,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0005-longest-palindromic-substring](https://github.com/triv906/DSA/tree/master/0005-longest-palindromic-substring) |
 | [0049-group-anagrams](https://github.com/triv906/DSA/tree/master/0049-group-anagrams) |
 | [0151-reverse-words-in-a-string](https://github.com/triv906/DSA/tree/master/0151-reverse-words-in-a-string) |
+| [0290-word-pattern](https://github.com/triv906/DSA/tree/master/0290-word-pattern) |
 | [0424-longest-repeating-character-replacement](https://github.com/triv906/DSA/tree/master/0424-longest-repeating-character-replacement) |
 | [0443-string-compression](https://github.com/triv906/DSA/tree/master/0443-string-compression) |
 | [0459-repeated-substring-pattern](https://github.com/triv906/DSA/tree/master/0459-repeated-substring-pattern) |
