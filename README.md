@@ -73,6 +73,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/triv906/DSA/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1929-concatenation-of-array](https://github.com/triv906/DSA/tree/master/1929-concatenation-of-array) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/triv906/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/triv906/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2073-time-needed-to-buy-tickets](https://github.com/triv906/DSA/tree/master/2073-time-needed-to-buy-tickets) |
 | [2104-sum-of-subarray-ranges](https://github.com/triv906/DSA/tree/master/2104-sum-of-subarray-ranges) |
 | [3842-toggle-light-bulbs](https://github.com/triv906/DSA/tree/master/3842-toggle-light-bulbs) |
@@ -137,6 +138,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0645-set-mismatch](https://github.com/triv906/DSA/tree/master/0645-set-mismatch) |
 | [1207-unique-number-of-occurrences](https://github.com/triv906/DSA/tree/master/1207-unique-number-of-occurrences) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/triv906/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/triv906/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/triv906/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/triv906/DSA/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
@@ -176,6 +178,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [1528-shuffle-string](https://github.com/triv906/DSA/tree/master/1528-shuffle-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/triv906/DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/triv906/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/triv906/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/triv906/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/triv906/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3884-first-matching-character-from-both-ends](https://github.com/triv906/DSA/tree/master/3884-first-matching-character-from-both-ends) |
@@ -237,6 +240,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | ------- |
 | [0169-majority-element](https://github.com/triv906/DSA/tree/master/0169-majority-element) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/triv906/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/triv906/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/triv906/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Stack
 |  |
