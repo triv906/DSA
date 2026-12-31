@@ -217,6 +217,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0547-number-of-provinces](https://github.com/triv906/DSA/tree/master/0547-number-of-provinces) |
+| [1791-find-center-of-star-graph](https://github.com/triv906/DSA/tree/master/1791-find-center-of-star-graph) |
 ## Bit Manipulation
 |  |
 | ------- |
