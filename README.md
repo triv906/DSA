@@ -307,6 +307,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/triv906/DSA/tree/master/0278-first-bad-version) |
 | [0287-find-the-duplicate-number](https://github.com/triv906/DSA/tree/master/0287-find-the-duplicate-number) |
 ## Pigeonhole Principle
 |  |
@@ -340,4 +341,8 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 |  |
 | ------- |
 | [0319-bulb-switcher](https://github.com/triv906/DSA/tree/master/0319-bulb-switcher) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/triv906/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
