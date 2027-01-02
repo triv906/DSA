@@ -138,6 +138,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0645-set-mismatch](https://github.com/triv906/DSA/tree/master/0645-set-mismatch) |
 | [1207-unique-number-of-occurrences](https://github.com/triv906/DSA/tree/master/1207-unique-number-of-occurrences) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/triv906/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [1796-second-largest-digit-in-a-string](https://github.com/triv906/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/triv906/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/triv906/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3842-toggle-light-bulbs](https://github.com/triv906/DSA/tree/master/3842-toggle-light-bulbs) |
@@ -176,6 +177,7 @@ Welcome to my DSA repository! This repository contains my solutions to various L
 | [0520-detect-capital](https://github.com/triv906/DSA/tree/master/0520-detect-capital) |
 | [0567-permutation-in-string](https://github.com/triv906/DSA/tree/master/0567-permutation-in-string) |
 | [1528-shuffle-string](https://github.com/triv906/DSA/tree/master/1528-shuffle-string) |
+| [1796-second-largest-digit-in-a-string](https://github.com/triv906/DSA/tree/master/1796-second-largest-digit-in-a-string) |
 | [1910-remove-all-occurrences-of-a-substring](https://github.com/triv906/DSA/tree/master/1910-remove-all-occurrences-of-a-substring) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/triv906/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/triv906/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
